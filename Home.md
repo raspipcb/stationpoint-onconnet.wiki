@@ -15,14 +15,14 @@
 * [ ] Misc
   - [ ] 1 x Zigbee module
   - [ ] 1 x I2C EEPROM
-  - [ ] RTC controller and a coin-cell battery
+  - [x] RTC controller and a coin-cell battery
   - [ ] Fan controller chip
   - [ ] CM Wi-Fi disabling jumper
   - [ ] CM Bluetooth disabling jumper
   - [ ] Reset button
 * [ ] Video
   - [ ] 1 x HDMI input (using HDMI-to-CSI converter IC)
-  - [ ] 1 x HDMI output
+  - [x] 1 x HDMI output
   - [ ] 1 x DSI output
 * [ ] IO
   - [ ] 40-pin Raspberry Pi compatible GPIO header (I2C and UART need to be green connector
