@@ -8,7 +8,7 @@
   - [ ] 5 x vertical USB Type-C (USB 2.0)
   - [ ] 1 x vertical USB Type-A (USB 2.0), internal
   - [ ] 1 x USB UART debug port
-  - [ ] 1 x USB Type-C for flashing OS to compute module's eMMC
+  - [x] 1 x USB Type-C for flashing OS to compute module's eMMC
   - [ ] 1 x MicroSD slot via USB
 * [ ] Ethernet
   - [ ] 2 x 100Mb Ethernet
