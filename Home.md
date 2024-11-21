@@ -2,7 +2,7 @@
 
 * [x] 1 x placeholder for Raspberry Pi Compute Module 4 and/or Raspberry Pi Compute Module 5
 * [ ] Video
-  - [ ] 1 x HDMI input (using HDMI-to-CSI converter IC)
+  - [ ] 1 x CSI input
   - [x] 1 x HDMI output
   - [ ] 1 x DSI output
 * [ ] PCIe
@@ -28,7 +28,7 @@
   - [ ] 1 x general purpose button switch
 * [ ] Misc
   - [ ] 1 x Zigbee module
-  - [x] 1 x I2C EEPROM
+  - [x] 1 x I2C EEPROM (via 8-pin DIP socket)
   - [x] RTC controller and a coin-cell battery
   - [x] Fan controller chip
   - [x] CM Wi-Fi disabling jumper
