@@ -16,7 +16,7 @@
   - [ ] 1 x Zigbee module
   - [ ] 1 x I2C EEPROM
   - [x] RTC controller and a coin-cell battery
-  - [ ] Fan controller chip
+  - [x] Fan controller chip
   - [x] CM Wi-Fi disabling jumper
   - [x] CM Bluetooth disabling jumper
   - [x] Reset button
