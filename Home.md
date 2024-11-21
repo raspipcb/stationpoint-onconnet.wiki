@@ -17,8 +17,8 @@
   - [ ] 1 x I2C EEPROM
   - [x] RTC controller and a coin-cell battery
   - [ ] Fan controller chip
-  - [ ] CM Wi-Fi disabling jumper
-  - [ ] CM Bluetooth disabling jumper
+  - [x] CM Wi-Fi disabling jumper
+  - [x] CM Bluetooth disabling jumper
   - [x] Reset button
 * [ ] Video
   - [ ] 1 x HDMI input (using HDMI-to-CSI converter IC)
