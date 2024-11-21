@@ -21,7 +21,7 @@
   - [ ] Reset button
 * [ ] Video
   - [ ] 1 x HDMI input (using HDMI-to-CSI converter IC)
-  - [ ] no HDMI output?
+  - [ ] 1 x HDMI output
 * [ ] IO
   - [ ] 40-pin Raspberry Pi compatible GPIO header (I2C and UART need to be green connector
   - [ ] GPIO VCC voltage 5V/3.3V selector (jumper or soft-controlled switch)
