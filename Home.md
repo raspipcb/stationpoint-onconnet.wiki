@@ -2,8 +2,8 @@
 
 * [x] 1 x placeholder for Raspberry Pi Compute Module 4 and/or Raspberry Pi Compute Module 5
 * [ ] Video
-  - [x] 1 x CSI input
   - [x] 1 x HDMI output
+  - [x] 1 x CSI input
   - [ ] 1 x DSI output
 * [ ] PCIe
   - [ ] 1 x 1-lane PCIe Gen 2.0, M.2 B-Key slot
