@@ -28,6 +28,7 @@
   - [ ] 1 x general purpose button switch
 * [ ] Misc
   - [ ] 1 x Zigbee module
+  - [ ] 1 x TPM security module
   - [x] 1 x I2C EEPROM (via 8-pin DIP socket)
   - [x] RTC controller and a coin-cell battery
   - [x] Fan controller chip
