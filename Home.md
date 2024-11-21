@@ -19,7 +19,7 @@
   - [ ] Fan controller chip
   - [ ] CM Wi-Fi disabling jumper
   - [ ] CM Bluetooth disabling jumper
-  - [ ] Reset button
+  - [x] Reset button
 * [ ] Video
   - [ ] 1 x HDMI input (using HDMI-to-CSI converter IC)
   - [x] 1 x HDMI output
