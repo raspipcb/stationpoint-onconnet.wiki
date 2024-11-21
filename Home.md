@@ -23,6 +23,7 @@
 * [ ] Video
   - [ ] 1 x HDMI input (using HDMI-to-CSI converter IC)
   - [ ] 1 x HDMI output
+  - [ ] 1 x DSI output
 * [ ] IO
   - [ ] 40-pin Raspberry Pi compatible GPIO header (I2C and UART need to be green connector
   - [ ] GPIO VCC voltage 5V/3.3V selector (jumper or soft-controlled switch)
