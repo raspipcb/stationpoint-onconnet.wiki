@@ -1,6 +1,6 @@
 # StationPoint OnConnet™ Requirements
 
-* [ ] 1 x placeholder for Raspberry Pi Compute Module 4 and/or Raspberry Pi Compute Module 5
+* [x] 1 x placeholder for Raspberry Pi Compute Module 4 and/or Raspberry Pi Compute Module 5
 * [ ] PCIe
   - [ ] 1 x 1-lane PCIe Gen 2.0, M.2 B-Key slot
   - [ ] 1 x Nano-SIM slot, side-inserting from board edge
