@@ -14,7 +14,7 @@
   - [ ] 2 x 100Mb Ethernet
 * [ ] Misc
   - [ ] 1 x Zigbee module
-  - [ ] 1 x I2C EEPROM
+  - [x] 1 x I2C EEPROM
   - [x] RTC controller and a coin-cell battery
   - [x] Fan controller chip
   - [x] CM Wi-Fi disabling jumper
