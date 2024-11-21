@@ -1,6 +1,10 @@
 # StationPoint OnConnet™ Requirements
 
 * [x] 1 x placeholder for Raspberry Pi Compute Module 4 and/or Raspberry Pi Compute Module 5
+* [ ] Video
+  - [ ] 1 x HDMI input (using HDMI-to-CSI converter IC)
+  - [x] 1 x HDMI output
+  - [ ] 1 x DSI output
 * [ ] PCIe
   - [ ] 1 x 1-lane PCIe Gen 2.0, M.2 B-Key slot
   - [ ] 1 x Nano-SIM slot, side-inserting from board edge
@@ -12,18 +16,6 @@
   - [ ] 1 x MicroSD slot via USB
 * [ ] Ethernet
   - [ ] 2 x 100Mb Ethernet
-* [ ] Misc
-  - [ ] 1 x Zigbee module
-  - [x] 1 x I2C EEPROM
-  - [x] RTC controller and a coin-cell battery
-  - [x] Fan controller chip
-  - [x] CM Wi-Fi disabling jumper
-  - [x] CM Bluetooth disabling jumper
-  - [x] Reset button
-* [ ] Video
-  - [ ] 1 x HDMI input (using HDMI-to-CSI converter IC)
-  - [x] 1 x HDMI output
-  - [ ] 1 x DSI output
 * [ ] IO
   - [ ] 40-pin Raspberry Pi compatible GPIO header (I2C and UART need to be green connector
   - [ ] GPIO VCC voltage 5V/3.3V selector (jumper or soft-controlled switch)
@@ -34,6 +26,14 @@
   - [ ] 4 x RGB LED
   - [ ] 1 x buzzer
   - [ ] 1 x general purpose button switch
+* [ ] Misc
+  - [ ] 1 x Zigbee module
+  - [x] 1 x I2C EEPROM
+  - [x] RTC controller and a coin-cell battery
+  - [x] Fan controller chip
+  - [x] CM Wi-Fi disabling jumper
+  - [x] CM Bluetooth disabling jumper
+  - [x] Reset button
 * [ ] Power supply
   - [ ] 1 x AC 120V power supply input
   - [ ] 1 x DC Barrel jack power supply input
