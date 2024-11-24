@@ -18,7 +18,7 @@
   - [ ] 1 x USB UART debug port
   - [x] 1 x USB Type-C for flashing OS to compute module's eMMC
 * [ ] IO
-  - [ ] 40-pin Raspberry Pi compatible GPIO header (I2C and UART need to be green connector
+  - [x] 40-pin Raspberry Pi compatible GPIO header (I2C and UART need to be green connector
   - [ ] GPIO VCC voltage 5V/3.3V selector (jumper or soft-controlled switch)
   - [ ] 1 x 8-ch 10bit ADC
   - [ ] 6 x NO Relays, 120V 30A rated
@@ -36,7 +36,12 @@
   - [x] CM Wi-Fi disabling jumper
   - [x] CM Bluetooth disabling jumper
   - [x] Reset button
-* [ ] Power supply
+* [ ] Power supplies
+  - [x] 5V 5A for CM5
+  - [ ] 5V 5A for USB peripherals and 40p GPIO connector.
+  - [x] 3.3V 3A for M.2 card
+  - [ ] 3.3V 3A for GPIO connector
+* [ ] Power sources
   - [ ] 1 x AC 120V power supply input
   - [ ] 1 x DC Barrel jack power supply input
   - [ ] 1 x Lithium battery for on-board UPS for 15 minutes run
