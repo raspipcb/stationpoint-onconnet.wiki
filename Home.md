@@ -6,7 +6,7 @@
   - [x] 1 x CSI input
   - [x] 1 x DSI output
 * [ ] PCIe
-  - [ ] 1 x 1-lane PCIe Gen 2.0, M.2 B-Key slot
+  - [x] 1 x 1-lane PCIe Gen 2.0, M.2 B-Key slot
   - [ ] 1 x Nano-SIM slot, side-inserting from board edge
 * [ ] USB
   - [ ] 5 x vertical USB Type-C (USB 2.0)
