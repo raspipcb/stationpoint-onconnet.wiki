@@ -1,22 +1,22 @@
 # StationPoint OnConnet™ Requirements
 
 * [x] 1 x placeholder for Raspberry Pi Compute Module 4 and/or Raspberry Pi Compute Module 5
-* [ ] Video
+* [x] Video
   - [x] 1 x HDMI output
   - [x] 1 x CSI input
   - [x] 1 x DSI output
-* [ ] PCIe
+* [x] PCIe
   - [x] 1 x 1-lane PCIe Gen 2.0, M.2 B-Key slot
   - [x] 1 x Nano-SIM slot, side-inserting from board edge
-* [ ] USB
-  - [ ] 1 x USB UART debug port
-  - [x] 1 x USB Type-C for flashing OS to compute module's eMMC
-  - [ ] 5 x vertical USB Type-C (USB 2.0)
-  - [ ] 1 x vertical USB Type-A (USB 2.0), internal
-  - [ ] 1 x MicroSD slot via USB
-  - [ ] 1 x 100Mb Ethernet via USB
 * [ ] Ethernet
   - [ ] 1 x 100Mb Ethernet directly to CM4
+* [ ] USB
+  - [ ] 1 x 100Mb Ethernet via USB
+  - [ ] 1 x MicroSD slot via USB
+  - [ ] 5 x vertical USB Type-C (USB 2.0)
+  - [ ] 1 x vertical USB Type-A (USB 2.0), internal
+  - [ ] 1 x USB UART debug port
+  - [x] 1 x USB Type-C for flashing OS to compute module's eMMC
 * [ ] IO
   - [ ] 40-pin Raspberry Pi compatible GPIO header (I2C and UART need to be green connector
   - [ ] GPIO VCC voltage 5V/3.3V selector (jumper or soft-controlled switch)
