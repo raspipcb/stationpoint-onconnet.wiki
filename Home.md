@@ -12,7 +12,7 @@
   - [x] 1 x 100Mb Ethernet directly to CM4
 * [ ] USB
   - [x] 1 x 100Mb Ethernet via USB
-  - [ ] 1 x MicroSD slot via USB
+  - [x] 1 x MicroSD slot via USB
   - [ ] 5 x vertical USB Type-C (USB 2.0)
   - [ ] 1 x vertical USB Type-A (USB 2.0), internal
   - [ ] 1 x USB UART debug port
