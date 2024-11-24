@@ -8,7 +8,7 @@
 * [x] PCIe
   - [x] 1 x 1-lane PCIe Gen 2.0, M.2 B-Key slot
   - [x] 1 x Nano-SIM slot, side-inserting from board edge
-* [ ] Ethernet
+* [x] Ethernet
   - [x] 1 x 100Mb Ethernet directly to CM4
 * [ ] USB
   - [x] 1 x 100Mb Ethernet via USB
