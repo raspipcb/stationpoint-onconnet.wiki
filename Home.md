@@ -42,7 +42,7 @@
   - [ ] 1 x Lithium battery for on-board UPS for 15 minutes run
 
 
-## Technical Debts
+## Tech Debts
 
 * [ ] check if correct I2C buses are used for CSI and DSI
 * [ ] check standoff heights for M.2
