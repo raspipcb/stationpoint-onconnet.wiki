@@ -39,3 +39,10 @@
   - [ ] 1 x AC 120V power supply input
   - [ ] 1 x DC Barrel jack power supply input
   - [ ] 1 x Lithium battery for on-board UPS for 15 minutes run
+
+
+## Technical Debts
+
+* [ ] check if correct I2C buses are used for CSI and DSI
+* [ ] check standoff heights for M.2
+* [ ] check SIM card connection to M.2, with power supply capacity
