@@ -17,7 +17,7 @@
   - [x] 1 x vertical USB Type-A (USB 2.0), internal
   - [ ] ~1 x USB UART debug port~
   - [x] 1 x USB Type-C for flashing OS to compute module's eMMC
-* [ ] IO
+* [x] IO
   - [x] 40-pin Raspberry Pi compatible GPIO header (I2C and UART need to be green connector
   - [x] 6 x NO Relays, 120V 30A rated
   - [x] 2 x NC Relays, 120V 30A rated
@@ -25,8 +25,8 @@
   - [x] 1 x 8-ch 10bit ADC
   - [x] 1 x isolated RS485
   - [x] 4 x RGB LED
-  - [ ] 1 x buzzer
-  - [ ] 1 x general purpose button switch
+  - [x] 1 x buzzer
+  - [x] 1 x general purpose button switch
 * [ ] Misc
   - [x] 1 x Zigbee module, ~via SMA antenna~ via U.FL antenna
   - [ ] 1 x TPM security module (SLB9670V)
