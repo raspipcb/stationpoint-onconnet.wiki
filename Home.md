@@ -15,7 +15,7 @@
   - [x] 1 x MicroSD slot via USB
   - [x] 5 x vertical USB Type-C (USB 2.0)
   - [x] 1 x vertical USB Type-A (USB 2.0), internal
-  - ~[ ] 1 x USB UART debug port~
+  - [ ] ~1 x USB UART debug port~
   - [x] 1 x USB Type-C for flashing OS to compute module's eMMC
 * [ ] IO
   - [x] 40-pin Raspberry Pi compatible GPIO header (I2C and UART need to be green connector
