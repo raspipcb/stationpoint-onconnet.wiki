@@ -22,7 +22,7 @@
   - [ ] GPIO VCC voltage 5V/3.3V selector (jumper or soft-controlled switch)
   - [ ] 1 x 8-ch 10bit ADC
   - [ ] 6 x NO Relays, 120V 30A rated
-  - [ ] 2 x NC Relays, 120V 30A rated
+  - [x] 2 x NC Relays, 120V 30A rated
   - [ ] 1 x isolated RS485
   - [ ] 4 x RGB LED
   - [ ] 1 x buzzer
