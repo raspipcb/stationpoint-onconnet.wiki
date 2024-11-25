@@ -28,7 +28,7 @@
   - [ ] 1 x buzzer
   - [ ] 1 x general purpose button switch
 * [ ] Misc
-  - [ ] 1 x Zigbee module, ~via SMA antenna~ via U.FL antenna
+  - [x] 1 x Zigbee module, ~via SMA antenna~ via U.FL antenna
   - [ ] 1 x TPM security module (SLB9670V)
   - [x] 1 x I2C EEPROM (via 8-pin DIP socket)
   - [x] RTC controller and a coin-cell battery
