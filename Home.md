@@ -21,7 +21,6 @@
   - [x] 40-pin Raspberry Pi compatible GPIO header (I2C and UART need to be green connector
   - [x] 6 x NO Relays, 120V 30A rated
   - [x] 2 x NC Relays, 120V 30A rated
-  - [ ] GPIO VCC voltage 5V/3.3V selector (jumper or soft-controlled switch)
   - [x] 1 x 8-ch 10bit ADC
   - [x] 1 x isolated RS485
   - [x] 4 x RGB LED
@@ -56,3 +55,4 @@
 * [ ] instead of using current-limiter IC, will 500mA SMD resettable fuses are enough for each USB downstream ports?
 * [ ] Zigbee module power gate
 * [ ] ADC input voltage divider
+* [ ] GPIO VCC voltage 5V/3.3V selector (jumper or soft-controlled switch)
