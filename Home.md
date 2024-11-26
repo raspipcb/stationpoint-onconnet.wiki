@@ -26,9 +26,9 @@
   - [x] 4 x RGB LED
   - [x] 1 x buzzer
   - [x] 1 x general purpose button switch
-* [ ] Misc
+* [x] Misc
   - [x] 1 x Zigbee module, ~via SMA antenna~ via U.FL antenna
-  - [ ] 1 x TPM security module (SLB9670V)
+  - [x] 1 x TPM security module (SLB9670V)
   - [x] 1 x I2C EEPROM (via 8-pin DIP socket)
   - [x] RTC controller and a coin-cell battery
   - [x] Fan controller chip
