@@ -1,4 +1,4 @@
-# StationPoint OnConnet™ Requirements
+## Requirements
 
 * [x] 1 x placeholder for Raspberry Pi Compute Module 4 and/or Raspberry Pi Compute Module 5
 * [x] Video
