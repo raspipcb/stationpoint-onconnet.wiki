@@ -10,12 +10,12 @@
   - [x] 1 x Nano-SIM slot, side-inserting from board edge
 * [x] Ethernet
   - [x] 1 x 100Mb Ethernet directly to CM4
-* [ ] USB
+* [x] USB
   - [x] 1 x 100Mb Ethernet via USB
   - [x] 1 x MicroSD slot via USB
   - [x] 5 x vertical USB Type-C (USB 2.0)
   - [x] ~1 x vertical USB Type-A (USB 2.0), internal~
-  - [ ] 2 x horizontal USB Type-A (stacked)
+  - [x] 2 x horizontal USB Type-A (stacked)
   - [ ] ~1 x USB UART debug port~
   - [x] 1 x USB Type-C for flashing OS to compute module's eMMC
 * [x] IO
