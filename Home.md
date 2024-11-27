@@ -38,11 +38,11 @@
   - [x] Reset button
 * [ ] Power supplies
   - [x] 5V 5A for CM5
-  - [ ] 5V 5A for USB peripherals and 40p GPIO connector.
+  - [x] 5V 5A for USB peripherals and 40p GPIO connector.
   - [x] 3.3V 3A for M.2 card
   - [ ] 3.3V 3A for GPIO connector
 * [ ] Power sources
-  - [ ] 1 x AC 120V power supply input
+  - [x] 1 x AC 120V power supply input
   - [ ] 1 x DC Barrel jack power supply input
   - [ ] 1 x Lithium battery for on-board UPS for 15 minutes run
 
