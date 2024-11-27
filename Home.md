@@ -10,7 +10,7 @@
   - [x] 1 x Nano-SIM slot, side-inserting from board edge
 * [x] Ethernet
   - [x] 1 x 100Mb Ethernet directly to CM4
-* [x] USB
+* [ ] USB
   - [x] 1 x 100Mb Ethernet via USB
   - [x] 1 x MicroSD slot via USB
   - [x] 5 x vertical USB Type-C (USB 2.0)
