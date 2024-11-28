@@ -20,7 +20,7 @@
   - [x] 40-pin Raspberry Pi compatible GPIO header (I2C and UART need to be green connector
   - [ ] 5 x NO Relays, 120V 10A rated
   - [ ] 2 x NC Relays, 120V 10A rated
-  - [x] 1 x 8-ch 10bit ADC
+  - [ ] 8-ch 10bit or more ADC, 0~5V range
   - [x] 1 x isolated RS485
   - [x] 4 x RGB LED
   - [x] 1 x buzzer
