@@ -18,8 +18,8 @@
   - [x] 1 x USB Type-C for flashing OS to compute module's eMMC
 * [x] IO
   - [x] 40-pin Raspberry Pi compatible GPIO header (I2C and UART need to be green connector
-  - [x] 6 x NO Relays, 120V 30A rated
-  - [x] 2 x NC Relays, 120V 30A rated
+  - [ ] 5 x NO Relays, 120V 10A rated
+  - [ ] 2 x NC Relays, 120V 10A rated
   - [x] 1 x 8-ch 10bit ADC
   - [x] 1 x isolated RS485
   - [x] 4 x RGB LED
@@ -40,8 +40,8 @@
   - [x] 3.3V 3A for M.2 card
   - [ ] 3.3V 3A for GPIO connector
 * [ ] Power sources
-  - [x] 1 x AC 120V power supply input
-  - [ ] 1 x DC Barrel jack power supply input
+  - [x] 1 x AC 120V power supply input, screw terminal
+  - [ ] 1 x DC power supply input, screw terminal
   - [ ] 1 x Lithium battery for on-board UPS for 15 minutes run
 
 
