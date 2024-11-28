@@ -16,7 +16,7 @@
   - [x] 2 x horizontal USB Type-A (stacked)
   - [ ] ~1 x USB UART debug port~
   - [x] 1 x USB Type-C for flashing OS to compute module's eMMC
-* [x] IO
+* [ ] IO
   - [x] 40-pin Raspberry Pi compatible GPIO header (I2C and UART need to be green connector
   - [ ] 5 x NO Relays, 120V 10A rated
   - [ ] 2 x NC Relays, 120V 10A rated
