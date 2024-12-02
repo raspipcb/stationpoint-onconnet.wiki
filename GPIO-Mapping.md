@@ -4,8 +4,8 @@ Pin    | Peripheral Pin | Note
 -------|----------------|-----
 GPIO 0 |                |     
 GPIO 1 |                |     
-GPIO 2 |                |     
-GPIO 3 |                |     
+GPIO 2 | SDA            |     
+GPIO 3 | SCL            |     
 GPIO 4 |                |     
 GPIO 5 | TPM_RST#       | 
 GPIO 6 | ZB_RST#        | 
