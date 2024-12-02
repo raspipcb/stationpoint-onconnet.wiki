@@ -51,7 +51,7 @@
 * [ ] check standoff heights for M.2
 * [ ] check SIM card connection to M.2, with power supply capacity
 * [ ] check if Green/Yellow LED swapped on USB 100M Ethernet
-* [ ] instead of using current-limiter IC, will 500mA SMD resettable fuses are enough for each USB downstream ports?
-* [ ] Zigbee module power gate
+* [x] instead of using current-limiter IC, will 500mA SMD resettable fuses are enough for each USB downstream ports?
+* [x] Zigbee module power gate
 * [ ] ADC input voltage divider
 * [ ] GPIO VCC voltage 5V/3.3V selector (jumper or soft-controlled switch)
