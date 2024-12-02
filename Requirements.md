@@ -34,15 +34,14 @@
   - [x] CM Wi-Fi disabling jumper
   - [x] CM Bluetooth disabling jumper
   - [x] Reset button
-* [ ] Power supplies
+* [x] Power supplies
   - [x] 5V 5A for CM5
   - [x] 5V 5A for USB peripherals and 40p GPIO connector.
   - [x] 3.3V 3A for M.2 card
-  - [ ] 3.3V 3A for GPIO connector
-* [ ] Power sources
+* [x] Power sources
   - [x] 1 x AC 120V power supply input, screw terminal
   - [x] 1 x DC power supply input, screw terminal
-  - [ ] 1 x Lithium battery for on-board UPS for 15 minutes run
+  - [x] 1 x Lithium battery for on-board UPS for 15 minutes run
 
 
 ## Tech Debts
