@@ -27,6 +27,6 @@ GPIO21 | BUZZER         |
 GPIO22 | BUTTON         | 
 GPIO23 |                |     
 GPIO24 | TPM_IRQ#       | 
-GPIO25 |                |     
+GPIO25 | ZB_EN          |     
 GPIO26 |                |     
 GPIO27 | RS485_DE       |     
