@@ -41,7 +41,7 @@
   - [ ] 3.3V 3A for GPIO connector
 * [ ] Power sources
   - [x] 1 x AC 120V power supply input, screw terminal
-  - [ ] 1 x DC power supply input, screw terminal
+  - [x] 1 x DC power supply input, screw terminal
   - [ ] 1 x Lithium battery for on-board UPS for 15 minutes run
 
 
