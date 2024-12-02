@@ -53,5 +53,5 @@
 * [ ] check if Green/Yellow LED swapped on USB 100M Ethernet
 * [x] instead of using current-limiter IC, will 500mA SMD resettable fuses are enough for each USB downstream ports?
 * [x] Zigbee module power gate
-* [ ] ADC input voltage divider
+* [x] ADC input voltage divider
 * [ ] GPIO VCC voltage 5V/3.3V selector (jumper or soft-controlled switch)
