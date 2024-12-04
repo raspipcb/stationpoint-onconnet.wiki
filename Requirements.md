@@ -46,11 +46,12 @@
 
 ## Tech Debts
 
-* [ ] check if correct I2C buses are used for CSI and DSI
-* [ ] check standoff heights for M.2
-* [ ] check SIM card connection to M.2, with power supply capacity
-* [ ] check if Green/Yellow LED swapped on USB 100M Ethernet
+* [x] check if correct I2C buses are used for CSI and DSI
+* [x] check standoff heights for M.2
 * [x] instead of using current-limiter IC, will 500mA SMD resettable fuses are enough for each USB downstream ports?
 * [x] Zigbee module power gate
 * [x] ADC input voltage divider
+* [ ] check SIM card connection to M.2, with power supply capacity
+* [ ] check if Green/Yellow LED swapped on USB 100M Ethernet
 * [ ] GPIO VCC voltage 5V/3.3V selector (jumper or soft-controlled switch)
+* [ ] USB CC pin for CM5
