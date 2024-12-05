@@ -53,5 +53,7 @@
 * [x] ADC input voltage divider
 * [ ] check SIM card connection to M.2, with power supply capacity
 * [ ] check if Green/Yellow LED swapped on USB 100M Ethernet
-* [ ] GPIO VCC voltage 5V/3.3V selector (jumper or soft-controlled switch)
+  - RTL8152 has not clear explanation for default LED settings.
+* [x] GPIO VCC voltage 5V/3.3V selector (jumper or soft-controlled switch)
 * [ ] USB CC pin for CM5
+  - USB C is not powering the board. The board is only powered by power supply or battery. Thus, USB CC pins are not connected.
